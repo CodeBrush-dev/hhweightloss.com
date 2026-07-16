@@ -349,14 +349,6 @@
   const alreadyExists = document.querySelector("#hh-seo-extra-content");
   if (alreadyExists) return;
 
-  const section = document.createElement("section");
-  section.id = "hh-seo-extra-content";
-  section.innerHTML = `
-    <div style="max-width:900px;margin:60px auto;padding:0 24px;line-height:1.7;">
-      <h1>Fuck You, son of the bitch.</h1>
-    </div>
-  `;
-
   const target = document.querySelector("main") || document.querySelector("#SITE_CONTAINER");
   if (target) target.appendChild(section);
 }
